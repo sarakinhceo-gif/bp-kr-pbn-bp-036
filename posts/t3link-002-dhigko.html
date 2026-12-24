@@ -22,7 +22,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(article, .content) :where(img[width][height]) { max-width:100%; height:auto; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="수원 프로그램 개발 업체">
   <meta property="og:description" content="수원에서 비즈니스 성장을 위한 최적의 소프트웨어 솔루션을 찾고 계신다면 전문적인 프로그램 개발 업체의 도움을 받는 것이 중요합니다.">
   <meta property="og:type" content="website">
